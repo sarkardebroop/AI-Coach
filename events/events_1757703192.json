@@ -1,0 +1,3794 @@
+[
+  {
+    "type": "kill",
+    "time": 0.0,
+    "actor": "Ph",
+    "target": "nk",
+    "frame_idx": 0,
+    "raw_line": "Ph nk"
+  },
+  {
+    "type": "kill",
+    "time": 0.5,
+    "actor": "Ne",
+    "target": "z",
+    "frame_idx": 1,
+    "raw_line": "\" Ne x z"
+  },
+  {
+    "type": "kill",
+    "time": 0.5,
+    "actor": ">",
+    "target": ".",
+    "frame_idx": 1,
+    "raw_line": "> & ."
+  },
+  {
+    "type": "kill",
+    "time": 0.5,
+    "actor": "ta",
+    "target": "ry",
+    "frame_idx": 1,
+    "raw_line": "ta ry"
+  },
+  {
+    "type": "kill",
+    "time": 1.0,
+    "actor": "7",
+    "target": "x",
+    "frame_idx": 2,
+    "raw_line": "7 Ne .f x"
+  },
+  {
+    "type": "kill",
+    "time": 1.0,
+    "actor": "i",
+    "target": ">",
+    "frame_idx": 2,
+    "raw_line": "i >"
+  },
+  {
+    "type": "kill",
+    "time": 1.0,
+    "actor": "hey",
+    "target": "3",
+    "frame_idx": 2,
+    "raw_line": "hey 3"
+  },
+  {
+    "type": "kill",
+    "time": 2.0,
+    "actor": "-",
+    "target": "|",
+    "frame_idx": 4,
+    "raw_line": "- mI t |"
+  },
+  {
+    "type": "kill",
+    "time": 2.0,
+    "actor": "13a",
+    "target": "7",
+    "frame_idx": 4,
+    "raw_line": "13a 7"
+  },
+  {
+    "type": "kill",
+    "time": 2.5,
+    "actor": "ew",
+    "target": "ON",
+    "frame_idx": 5,
+    "raw_line": "ew | ON"
+  },
+  {
+    "type": "kill",
+    "time": 3.0,
+    "actor": "7",
+    "target": "a",
+    "frame_idx": 6,
+    "raw_line": "7 a a"
+  },
+  {
+    "type": "kill",
+    "time": 3.0,
+    "actor": "er,",
+    "target": "-\u201d",
+    "frame_idx": 6,
+    "raw_line": "er, 4 t =f -\u201d"
+  },
+  {
+    "type": "kill",
+    "time": 4.0,
+    "actor": "hy",
+    "target": "ay",
+    "frame_idx": 8,
+    "raw_line": "hy dye gt tT ay"
+  },
+  {
+    "type": "kill",
+    "time": 4.0,
+    "actor": "aR",
+    "target": "TRS",
+    "frame_idx": 8,
+    "raw_line": "aR i TRS"
+  },
+  {
+    "type": "kill",
+    "time": 4.5,
+    "actor": "x...",
+    "target": "ae",
+    "frame_idx": 9,
+    "raw_line": "x... ae"
+  },
+  {
+    "type": "kill",
+    "time": 6.0,
+    "actor": "A",
+    "target": "a",
+    "frame_idx": 12,
+    "raw_line": "A T2000 \u00b0 a"
+  },
+  {
+    "type": "kill",
+    "time": 6.5,
+    "actor": "7",
+    "target": "oe",
+    "frame_idx": 13,
+    "raw_line": "7 a. oe"
+  },
+  {
+    "type": "kill",
+    "time": 7.5,
+    "actor": "-",
+    "target": "ae",
+    "frame_idx": 15,
+    "raw_line": "- ae"
+  },
+  {
+    "type": "kill",
+    "time": 8.5,
+    "actor": "\u2014\u2014\u2014",
+    "target": "ie",
+    "frame_idx": 17,
+    "raw_line": "\u2014\u2014\u2014 ie"
+  },
+  {
+    "type": "kill",
+    "time": 10.0,
+    "actor": ".\u2014",
+    "target": "a",
+    "frame_idx": 20,
+    "raw_line": ".\u2014 a"
+  },
+  {
+    "type": "kill",
+    "time": 12.0,
+    "actor": "ea",
+    "target": "-\u2014",
+    "frame_idx": 24,
+    "raw_line": "ea -\u2014"
+  },
+  {
+    "type": "kill",
+    "time": 12.0,
+    "actor": "=",
+    "target": "a",
+    "frame_idx": 24,
+    "raw_line": "= a"
+  },
+  {
+    "type": "kill",
+    "time": 13.5,
+    "actor": ".",
+    "target": "1340",
+    "frame_idx": 27,
+    "raw_line": ". 1340"
+  },
+  {
+    "type": "kill",
+    "time": 14.0,
+    "actor": ".",
+    "target": "W383",
+    "frame_idx": 28,
+    "raw_line": ". W383"
+  },
+  {
+    "type": "kill",
+    "time": 14.5,
+    "actor": "a",
+    "target": "Qws",
+    "frame_idx": 29,
+    "raw_line": "a + J Qws"
+  },
+  {
+    "type": "kill",
+    "time": 15.0,
+    "actor": ",",
+    "target": "V3",
+    "frame_idx": 30,
+    "raw_line": ", V3"
+  },
+  {
+    "type": "kill",
+    "time": 16.0,
+    "actor": "on",
+    "target": "Tine)",
+    "frame_idx": 32,
+    "raw_line": "on bc Tine)"
+  },
+  {
+    "type": "kill",
+    "time": 16.5,
+    "actor": "~",
+    "target": "W383",
+    "frame_idx": 33,
+    "raw_line": "~ W383"
+  },
+  {
+    "type": "kill",
+    "time": 17.0,
+    "actor": "eee",
+    "target": "CURE",
+    "frame_idx": 34,
+    "raw_line": "eee BC CURE"
+  },
+  {
+    "type": "kill",
+    "time": 17.5,
+    "actor": "Amie",
+    "target": "a,",
+    "frame_idx": 35,
+    "raw_line": "Amie a,"
+  },
+  {
+    "type": "kill",
+    "time": 18.0,
+    "actor": "_\u2014",
+    "target": "oS",
+    "frame_idx": 36,
+    "raw_line": "_\u2014 - oS"
+  },
+  {
+    "type": "kill",
+    "time": 18.5,
+    "actor": "a",
+    "target": "_",
+    "frame_idx": 37,
+    "raw_line": "a _"
+  },
+  {
+    "type": "kill",
+    "time": 19.5,
+    "actor": "in",
+    "target": "\u00ab+",
+    "frame_idx": 39,
+    "raw_line": "in \u00ab+"
+  },
+  {
+    "type": "kill",
+    "time": 20.0,
+    "actor": "ra",
+    "target": "\u201d",
+    "frame_idx": 40,
+    "raw_line": "ra \u201d"
+  },
+  {
+    "type": "kill",
+    "time": 20.0,
+    "actor": "ee.",
+    "target": "*",
+    "frame_idx": 40,
+    "raw_line": "ee. *"
+  },
+  {
+    "type": "kill",
+    "time": 20.5,
+    "actor": "_",
+    "target": "\u2014,,-",
+    "frame_idx": 41,
+    "raw_line": "_ \u2014,,-"
+  },
+  {
+    "type": "kill",
+    "time": 22.5,
+    "actor": ".",
+    "target": "ae",
+    "frame_idx": 45,
+    "raw_line": ". ae"
+  },
+  {
+    "type": "kill",
+    "time": 23.5,
+    "actor": "4",
+    "target": "Zu",
+    "frame_idx": 47,
+    "raw_line": "4 Zu"
+  },
+  {
+    "type": "kill",
+    "time": 24.5,
+    "actor": "oe",
+    "target": "ae",
+    "frame_idx": 49,
+    "raw_line": "oe fe ae"
+  },
+  {
+    "type": "kill",
+    "time": 27.5,
+    "actor": "i",
+    "target": "\u2122\u201c",
+    "frame_idx": 55,
+    "raw_line": "i va \u2122\u201c"
+  },
+  {
+    "type": "kill",
+    "time": 27.5,
+    "actor": "oy",
+    "target": ".",
+    "frame_idx": 55,
+    "raw_line": "oy i] ."
+  },
+  {
+    "type": "kill",
+    "time": 27.5,
+    "actor": ".",
+    "target": "<@",
+    "frame_idx": 55,
+    "raw_line": ". \u201c <@"
+  },
+  {
+    "type": "kill",
+    "time": 30.0,
+    "actor": "tye)",
+    "target": "A",
+    "frame_idx": 60,
+    "raw_line": "tye) A"
+  },
+  {
+    "type": "kill",
+    "time": 30.5,
+    "actor": "~",
+    "target": "Ton",
+    "frame_idx": 61,
+    "raw_line": "~ bik Ton"
+  },
+  {
+    "type": "kill",
+    "time": 32.0,
+    "actor": "~~",
+    "target": ">",
+    "frame_idx": 64,
+    "raw_line": "~~ \\ >"
+  },
+  {
+    "type": "kill",
+    "time": 33.0,
+    "actor": ":",
+    "target": "ail",
+    "frame_idx": 66,
+    "raw_line": ": ail"
+  },
+  {
+    "type": "kill",
+    "time": 36.0,
+    "actor": "\u201cTS",
+    "target": "\u2018",
+    "frame_idx": 72,
+    "raw_line": "\u201cTS qQwen \u2018"
+  },
+  {
+    "type": "kill",
+    "time": 41.0,
+    "actor": "\u2014_",
+    "target": "-X",
+    "frame_idx": 82,
+    "raw_line": "\u2014_ -X"
+  },
+  {
+    "type": "kill",
+    "time": 42.0,
+    "actor": "~~",
+    "target": "-",
+    "frame_idx": 84,
+    "raw_line": "~~ _ ee -"
+  },
+  {
+    "type": "kill",
+    "time": 43.0,
+    "actor": "N",
+    "target": "_\u2014",
+    "frame_idx": 86,
+    "raw_line": "N 1guu. | _\u2014"
+  },
+  {
+    "type": "kill",
+    "time": 45.0,
+    "actor": "D",
+    "target": "ae",
+    "frame_idx": 90,
+    "raw_line": "D .. 7 ae"
+  },
+  {
+    "type": "kill",
+    "time": 45.5,
+    "actor": "Does",
+    "target": "\u2014\u2014",
+    "frame_idx": 91,
+    "raw_line": "Does \u2014\u2014"
+  },
+  {
+    "type": "kill",
+    "time": 46.0,
+    "actor": "-",
+    "target": "og",
+    "frame_idx": 92,
+    "raw_line": "- gun og"
+  },
+  {
+    "type": "kill",
+    "time": 46.5,
+    "actor": "Bo",
+    "target": "KOS",
+    "frame_idx": 93,
+    "raw_line": "Bo KOS"
+  },
+  {
+    "type": "kill",
+    "time": 46.5,
+    "actor": "\\,",
+    "target": "a",
+    "frame_idx": 93,
+    "raw_line": "\\, Dut. a"
+  },
+  {
+    "type": "kill",
+    "time": 47.0,
+    "actor": "guy",
+    "target": "Le",
+    "frame_idx": 94,
+    "raw_line": "guy fo Le"
+  },
+  {
+    "type": "kill",
+    "time": 47.5,
+    "actor": "y",
+    "target": "(or",
+    "frame_idx": 95,
+    "raw_line": "y oun. (or"
+  },
+  {
+    "type": "kill",
+    "time": 48.0,
+    "actor": "y",
+    "target": "rer",
+    "frame_idx": 96,
+    "raw_line": "y Bw. rer"
+  },
+  {
+    "type": "kill",
+    "time": 48.0,
+    "actor": ">",
+    "target": ",",
+    "frame_idx": 96,
+    "raw_line": "> ,"
+  },
+  {
+    "type": "kill",
+    "time": 49.0,
+    "actor": "&Y",
+    "target": "oom",
+    "frame_idx": 98,
+    "raw_line": "&Y Se f oom"
+  },
+  {
+    "type": "kill",
+    "time": 49.5,
+    "actor": "\u2014\u2014",
+    "target": "\u2014",
+    "frame_idx": 99,
+    "raw_line": "\u2014\u2014 \u2014"
+  },
+  {
+    "type": "kill",
+    "time": 50.5,
+    "actor": "~~",
+    "target": "-q",
+    "frame_idx": 101,
+    "raw_line": "~~ a -q"
+  },
+  {
+    "type": "kill",
+    "time": 51.0,
+    "actor": "7",
+    "target": "a",
+    "frame_idx": 102,
+    "raw_line": "7 a"
+  },
+  {
+    "type": "kill",
+    "time": 51.0,
+    "actor": "\u2014C1g60",
+    "target": ".\u2014",
+    "frame_idx": 102,
+    "raw_line": "\u2014C1g60 .\u2014"
+  },
+  {
+    "type": "kill",
+    "time": 52.0,
+    "actor": "4",
+    "target": ":",
+    "frame_idx": 104,
+    "raw_line": "4 Qua 7 :"
+  },
+  {
+    "type": "kill",
+    "time": 52.5,
+    "actor": "\u2014_",
+    "target": ",",
+    "frame_idx": 105,
+    "raw_line": "\u2014_ ,"
+  },
+  {
+    "type": "kill",
+    "time": 55.0,
+    "actor": ">>,",
+    "target": "Ge",
+    "frame_idx": 110,
+    "raw_line": ">>, Ge"
+  },
+  {
+    "type": "kill",
+    "time": 57.0,
+    "actor": "fF",
+    "target": "Se",
+    "frame_idx": 114,
+    "raw_line": "fF Se"
+  },
+  {
+    "type": "kill",
+    "time": 59.5,
+    "actor": "|)",
+    "target": "ei",
+    "frame_idx": 119,
+    "raw_line": "|) ei"
+  },
+  {
+    "type": "kill",
+    "time": 62.0,
+    "actor": "NG",
+    "target": "~",
+    "frame_idx": 124,
+    "raw_line": "NG Bc CEE) 7 ~"
+  },
+  {
+    "type": "kill",
+    "time": 64.0,
+    "actor": "}",
+    "target": "oN",
+    "frame_idx": 128,
+    "raw_line": "} oN"
+  },
+  {
+    "type": "kill",
+    "time": 65.0,
+    "actor": "\u2014&.",
+    "target": ".",
+    "frame_idx": 130,
+    "raw_line": "\u2014&. . ."
+  },
+  {
+    "type": "kill",
+    "time": 65.5,
+    "actor": "7",
+    "target": "i",
+    "frame_idx": 131,
+    "raw_line": "7 i"
+  },
+  {
+    "type": "kill",
+    "time": 70.5,
+    "actor": "\u00bb?",
+    "target": "SE",
+    "frame_idx": 141,
+    "raw_line": "\u00bb? SE"
+  },
+  {
+    "type": "kill",
+    "time": 72.0,
+    "actor": "et",
+    "target": "tee",
+    "frame_idx": 144,
+    "raw_line": "et tee"
+  },
+  {
+    "type": "kill",
+    "time": 73.0,
+    "actor": "7.",
+    "target": "ne",
+    "frame_idx": 146,
+    "raw_line": "7. ne"
+  },
+  {
+    "type": "kill",
+    "time": 74.0,
+    "actor": "~_",
+    "target": "\u00a3x~\u201c\u2014-_..,",
+    "frame_idx": 148,
+    "raw_line": "~_  \u00a3x~\u201c\u2014-_..,"
+  },
+  {
+    "type": "kill",
+    "time": 74.5,
+    "actor": "Be",
+    "target": "ae",
+    "frame_idx": 149,
+    "raw_line": "Be ae"
+  },
+  {
+    "type": "kill",
+    "time": 76.5,
+    "actor": "oar",
+    "target": "=a",
+    "frame_idx": 153,
+    "raw_line": "oar =a"
+  },
+  {
+    "type": "kill",
+    "time": 77.0,
+    "actor": "ae",
+    "target": "|",
+    "frame_idx": 154,
+    "raw_line": "ae |"
+  },
+  {
+    "type": "kill",
+    "time": 78.0,
+    "actor": "\u2014",
+    "target": "Oh",
+    "frame_idx": 156,
+    "raw_line": "\u2014 -\u2014 Oh"
+  },
+  {
+    "type": "kill",
+    "time": 80.0,
+    "actor": ";",
+    "target": "a",
+    "frame_idx": 160,
+    "raw_line": "; a"
+  },
+  {
+    "type": "kill",
+    "time": 80.0,
+    "actor": "\u2014",
+    "target": "4",
+    "frame_idx": 160,
+    "raw_line": "\u2014 4"
+  },
+  {
+    "type": "kill",
+    "time": 80.5,
+    "actor": ">",
+    "target": "4",
+    "frame_idx": 161,
+    "raw_line": "> 4"
+  },
+  {
+    "type": "kill",
+    "time": 81.0,
+    "actor": "_",
+    "target": "\u2018s",
+    "frame_idx": 162,
+    "raw_line": "_ \u2018s"
+  },
+  {
+    "type": "kill",
+    "time": 81.0,
+    "actor": "We",
+    "target": ".",
+    "frame_idx": 162,
+    "raw_line": "We ."
+  },
+  {
+    "type": "kill",
+    "time": 82.5,
+    "actor": "r",
+    "target": "a",
+    "frame_idx": 165,
+    "raw_line": "r 8 = a"
+  },
+  {
+    "type": "kill",
+    "time": 84.0,
+    "actor": "6,",
+    "target": "ee,",
+    "frame_idx": 168,
+    "raw_line": "6, ee,"
+  },
+  {
+    "type": "kill",
+    "time": 84.5,
+    "actor": "Pr.",
+    "target": "4",
+    "frame_idx": 169,
+    "raw_line": "Pr. % 4"
+  },
+  {
+    "type": "kill",
+    "time": 85.0,
+    "actor": "m=",
+    "target": "@",
+    "frame_idx": 170,
+    "raw_line": "m= @"
+  },
+  {
+    "type": "kill",
+    "time": 85.5,
+    "actor": "\u2014_",
+    "target": "v4]",
+    "frame_idx": 171,
+    "raw_line": "\u2014_ v4]"
+  },
+  {
+    "type": "kill",
+    "time": 85.5,
+    "actor": "me",
+    "target": "0\u00b0",
+    "frame_idx": 171,
+    "raw_line": "me 0\u00b0"
+  },
+  {
+    "type": "kill",
+    "time": 86.5,
+    "actor": ">",
+    "target": "GS",
+    "frame_idx": 173,
+    "raw_line": "> GS"
+  },
+  {
+    "type": "kill",
+    "time": 87.0,
+    "actor": "iN",
+    "target": ".",
+    "frame_idx": 174,
+    "raw_line": "iN a? ."
+  },
+  {
+    "type": "kill",
+    "time": 87.5,
+    "actor": "\u2014",
+    "target": "ht",
+    "frame_idx": 175,
+    "raw_line": "\u2014 ht"
+  },
+  {
+    "type": "kill",
+    "time": 89.0,
+    "actor": "\u2014w",
+    "target": "iF",
+    "frame_idx": 178,
+    "raw_line": "\u2014w iF"
+  },
+  {
+    "type": "kill",
+    "time": 89.5,
+    "actor": "TN",
+    "target": "2..",
+    "frame_idx": 179,
+    "raw_line": "TN 2.."
+  },
+  {
+    "type": "kill",
+    "time": 90.0,
+    "actor": "-._",
+    "target": "a",
+    "frame_idx": 180,
+    "raw_line": "-._ a"
+  },
+  {
+    "type": "kill",
+    "time": 90.5,
+    "actor": "wa",
+    "target": "a",
+    "frame_idx": 181,
+    "raw_line": "wa a"
+  },
+  {
+    "type": "kill",
+    "time": 90.5,
+    "actor": "NS",
+    "target": "a",
+    "frame_idx": 181,
+    "raw_line": "NS a"
+  },
+  {
+    "type": "kill",
+    "time": 90.5,
+    "actor": "\u2014",
+    "target": "ane",
+    "frame_idx": 181,
+    "raw_line": "\u2014 ane"
+  },
+  {
+    "type": "kill",
+    "time": 92.0,
+    "actor": ">",
+    "target": "~",
+    "frame_idx": 184,
+    "raw_line": "> ~"
+  },
+  {
+    "type": "kill",
+    "time": 93.0,
+    "actor": "\u00bb",
+    "target": "ee",
+    "frame_idx": 186,
+    "raw_line": "\u00bb ee"
+  },
+  {
+    "type": "kill",
+    "time": 97.0,
+    "actor": "i",
+    "target": "A",
+    "frame_idx": 194,
+    "raw_line": "i A"
+  },
+  {
+    "type": "kill",
+    "time": 101.0,
+    "actor": "5",
+    "target": "Gitte",
+    "frame_idx": 202,
+    "raw_line": "5 Gitte"
+  },
+  {
+    "type": "kill",
+    "time": 103.5,
+    "actor": "TT",
+    "target": "me",
+    "frame_idx": 207,
+    "raw_line": "TT me"
+  },
+  {
+    "type": "kill",
+    "time": 104.0,
+    "actor": "=",
+    "target": "i\u00a3e~-",
+    "frame_idx": 208,
+    "raw_line": "= i\u00a3e~-"
+  },
+  {
+    "type": "kill",
+    "time": 105.5,
+    "actor": "\u2014\u2014",
+    "target": "\u00ab=",
+    "frame_idx": 211,
+    "raw_line": "\u2014\u2014 \u00ab="
+  },
+  {
+    "type": "kill",
+    "time": 106.5,
+    "actor": "Zi",
+    "target": "oo\u201d",
+    "frame_idx": 213,
+    "raw_line": "Zi oo\u201d"
+  },
+  {
+    "type": "kill",
+    "time": 109.0,
+    "actor": "><",
+    "target": "|",
+    "frame_idx": 218,
+    "raw_line": ">< |"
+  },
+  {
+    "type": "kill",
+    "time": 110.0,
+    "actor": "=~",
+    "target": "6UCUN",
+    "frame_idx": 220,
+    "raw_line": "=~ 6UCUN"
+  },
+  {
+    "type": "kill",
+    "time": 110.5,
+    "actor": "+>",
+    "target": "=|",
+    "frame_idx": 221,
+    "raw_line": "+> wm =|"
+  },
+  {
+    "type": "kill",
+    "time": 111.0,
+    "actor": "~~,",
+    "target": "aim",
+    "frame_idx": 222,
+    "raw_line": "~~, aim"
+  },
+  {
+    "type": "kill",
+    "time": 112.5,
+    "actor": "XQ",
+    "target": "6ute",
+    "frame_idx": 225,
+    "raw_line": "XQ 6ute"
+  },
+  {
+    "type": "kill",
+    "time": 113.0,
+    "actor": ">",
+    "target": "~",
+    "frame_idx": 226,
+    "raw_line": "> ~"
+  },
+  {
+    "type": "kill",
+    "time": 113.0,
+    "actor": "a",
+    "target": ".",
+    "frame_idx": 226,
+    "raw_line": "a ;) ."
+  },
+  {
+    "type": "kill",
+    "time": 114.0,
+    "actor": "_",
+    "target": ">",
+    "frame_idx": 228,
+    "raw_line": "_ >"
+  },
+  {
+    "type": "kill",
+    "time": 114.0,
+    "actor": "\\",
+    "target": "bee",
+    "frame_idx": 228,
+    "raw_line": "\\ bee"
+  },
+  {
+    "type": "kill",
+    "time": 114.5,
+    "actor": "a",
+    "target": "=",
+    "frame_idx": 229,
+    "raw_line": "a ="
+  },
+  {
+    "type": "kill",
+    "time": 114.5,
+    "actor": "Ff",
+    "target": ".",
+    "frame_idx": 229,
+    "raw_line": "Ff eo ."
+  },
+  {
+    "type": "kill",
+    "time": 115.0,
+    "actor": "-",
+    "target": "gms",
+    "frame_idx": 230,
+    "raw_line": "- gms"
+  },
+  {
+    "type": "kill",
+    "time": 116.5,
+    "actor": "\u2014",
+    "target": "i",
+    "frame_idx": 233,
+    "raw_line": "\u2014 i"
+  },
+  {
+    "type": "kill",
+    "time": 118.5,
+    "actor": "Cie",
+    "target": "|",
+    "frame_idx": 237,
+    "raw_line": "Cie F |"
+  },
+  {
+    "type": "kill",
+    "time": 119.0,
+    "actor": ">",
+    "target": "\u00a3\u00a9",
+    "frame_idx": 238,
+    "raw_line": "> \u00a3\u00a9"
+  },
+  {
+    "type": "kill",
+    "time": 119.5,
+    "actor": "ae",
+    "target": "\\.",
+    "frame_idx": 239,
+    "raw_line": "ae ' \\."
+  },
+  {
+    "type": "kill",
+    "time": 120.5,
+    "actor": "~~",
+    "target": "Sa",
+    "frame_idx": 241,
+    "raw_line": "~~ ., Sa"
+  },
+  {
+    "type": "kill",
+    "time": 121.0,
+    "actor": "a",
+    "target": "Aes",
+    "frame_idx": 242,
+    "raw_line": "a Aes"
+  },
+  {
+    "type": "kill",
+    "time": 122.0,
+    "actor": "Pe",
+    "target": "<",
+    "frame_idx": 244,
+    "raw_line": "Pe <"
+  },
+  {
+    "type": "kill",
+    "time": 123.0,
+    "actor": "aN",
+    "target": "-",
+    "frame_idx": 246,
+    "raw_line": "aN -"
+  },
+  {
+    "type": "kill",
+    "time": 123.5,
+    "actor": "a",
+    "target": "\u201c=",
+    "frame_idx": 247,
+    "raw_line": "a a \u201c="
+  },
+  {
+    "type": "kill",
+    "time": 124.0,
+    "actor": "oN",
+    "target": "N",
+    "frame_idx": 248,
+    "raw_line": "oN eo N"
+  },
+  {
+    "type": "kill",
+    "time": 124.5,
+    "actor": "\u2014_\u2014~",
+    "target": "\u2122",
+    "frame_idx": 249,
+    "raw_line": "\u2014_\u2014~ \u2122"
+  },
+  {
+    "type": "kill",
+    "time": 125.0,
+    "actor": ">",
+    "target": "ea",
+    "frame_idx": 250,
+    "raw_line": "> ea"
+  },
+  {
+    "type": "kill",
+    "time": 126.0,
+    "actor": "~",
+    "target": "&.",
+    "frame_idx": 252,
+    "raw_line": "~ &."
+  },
+  {
+    "type": "kill",
+    "time": 126.5,
+    "actor": ">>",
+    "target": "Wh",
+    "frame_idx": 253,
+    "raw_line": ">> Wh"
+  },
+  {
+    "type": "kill",
+    "time": 127.0,
+    "actor": "\u2018>",
+    "target": "il",
+    "frame_idx": 254,
+    "raw_line": "\u2018> il"
+  },
+  {
+    "type": "kill",
+    "time": 127.5,
+    "actor": "4",
+    "target": "_",
+    "frame_idx": 255,
+    "raw_line": "4 ous _"
+  },
+  {
+    "type": "kill",
+    "time": 130.5,
+    "actor": "TF",
+    "target": "_",
+    "frame_idx": 261,
+    "raw_line": "TF 4 _"
+  },
+  {
+    "type": "kill",
+    "time": 131.0,
+    "actor": "|",
+    "target": "\u00b0",
+    "frame_idx": 262,
+    "raw_line": "| \u00b0"
+  },
+  {
+    "type": "kill",
+    "time": 133.5,
+    "actor": "\u2014\u2014\u2014\u2014\u201d",
+    "target": "lil",
+    "frame_idx": 267,
+    "raw_line": "\u2014\u2014\u2014\u2014\u201d lil"
+  },
+  {
+    "type": "kill",
+    "time": 134.5,
+    "actor": "ae",
+    "target": "a",
+    "frame_idx": 269,
+    "raw_line": "ae a"
+  },
+  {
+    "type": "kill",
+    "time": 135.5,
+    "actor": "i",
+    "target": "==,",
+    "frame_idx": 271,
+    "raw_line": "i ==,"
+  },
+  {
+    "type": "kill",
+    "time": 136.0,
+    "actor": "ee",
+    "target": "ll",
+    "frame_idx": 272,
+    "raw_line": "ee ll"
+  },
+  {
+    "type": "kill",
+    "time": 138.0,
+    "actor": "\u201cXK",
+    "target": ",",
+    "frame_idx": 276,
+    "raw_line": "\u201cXK Gee . ,"
+  },
+  {
+    "type": "kill",
+    "time": 138.5,
+    "actor": "<<",
+    "target": "pee",
+    "frame_idx": 277,
+    "raw_line": "<< 2 pee"
+  },
+  {
+    "type": "kill",
+    "time": 139.5,
+    "actor": "\u2014",
+    "target": "i.",
+    "frame_idx": 279,
+    "raw_line": "\u2014 - . i."
+  },
+  {
+    "type": "kill",
+    "time": 139.5,
+    "actor": "\u2014>",
+    "target": "a",
+    "frame_idx": 279,
+    "raw_line": "\u2014> a"
+  },
+  {
+    "type": "kill",
+    "time": 141.5,
+    "actor": "Be",
+    "target": "1262",
+    "frame_idx": 283,
+    "raw_line": "Be 1262"
+  },
+  {
+    "type": "kill",
+    "time": 142.0,
+    "actor": "om",
+    "target": "|",
+    "frame_idx": 284,
+    "raw_line": "om |"
+  },
+  {
+    "type": "kill",
+    "time": 142.0,
+    "actor": ",",
+    "target": "12m",
+    "frame_idx": 284,
+    "raw_line": ", Bu 12m"
+  },
+  {
+    "type": "kill",
+    "time": 142.5,
+    "actor": "aA",
+    "target": "=>",
+    "frame_idx": 285,
+    "raw_line": "aA =>"
+  },
+  {
+    "type": "kill",
+    "time": 142.5,
+    "actor": "7",
+    "target": ":",
+    "frame_idx": 285,
+    "raw_line": "7 7 Qw2 :"
+  },
+  {
+    "type": "kill",
+    "time": 143.0,
+    "actor": "Brom",
+    "target": "}",
+    "frame_idx": 286,
+    "raw_line": "Brom }"
+  },
+  {
+    "type": "kill",
+    "time": 143.5,
+    "actor": "oa.",
+    "target": "122",
+    "frame_idx": 287,
+    "raw_line": "oa. 122"
+  },
+  {
+    "type": "kill",
+    "time": 144.0,
+    "actor": "ay",
+    "target": "12w2",
+    "frame_idx": 288,
+    "raw_line": "ay 12w2"
+  },
+  {
+    "type": "kill",
+    "time": 144.5,
+    "actor": "oo",
+    "target": "TT",
+    "frame_idx": 289,
+    "raw_line": "oo TT"
+  },
+  {
+    "type": "kill",
+    "time": 145.0,
+    "actor": "PX",
+    "target": "1062",
+    "frame_idx": 290,
+    "raw_line": "PX 1062"
+  },
+  {
+    "type": "kill",
+    "time": 145.5,
+    "actor": "roy",
+    "target": "42",
+    "frame_idx": 291,
+    "raw_line": "roy 1Q 42"
+  },
+  {
+    "type": "kill",
+    "time": 146.0,
+    "actor": "HN",
+    "target": "1942",
+    "frame_idx": 292,
+    "raw_line": "HN 1942"
+  },
+  {
+    "type": "kill",
+    "time": 146.5,
+    "actor": "ee",
+    "target": ".",
+    "frame_idx": 293,
+    "raw_line": "ee ."
+  },
+  {
+    "type": "kill",
+    "time": 147.0,
+    "actor": "toy",
+    "target": "Qu",
+    "frame_idx": 294,
+    "raw_line": "toy Qu"
+  },
+  {
+    "type": "kill",
+    "time": 149.0,
+    "actor": "yl",
+    "target": "ae",
+    "frame_idx": 298,
+    "raw_line": "yl \u2018 ae"
+  },
+  {
+    "type": "kill",
+    "time": 149.0,
+    "actor": "eK",
+    "target": "Guz",
+    "frame_idx": 298,
+    "raw_line": "eK Guz"
+  },
+  {
+    "type": "kill",
+    "time": 149.5,
+    "actor": ".",
+    "target": "Gm",
+    "frame_idx": 299,
+    "raw_line": ". Gm"
+  },
+  {
+    "type": "kill",
+    "time": 150.5,
+    "actor": "SS",
+    "target": ".",
+    "frame_idx": 301,
+    "raw_line": "SS Guz . ."
+  },
+  {
+    "type": "kill",
+    "time": 151.0,
+    "actor": "...",
+    "target": "&.",
+    "frame_idx": 302,
+    "raw_line": "... mw &."
+  },
+  {
+    "type": "kill",
+    "time": 151.5,
+    "actor": "7,",
+    "target": "es",
+    "frame_idx": 303,
+    "raw_line": "7, ae ; \u00bb es"
+  },
+  {
+    "type": "kill",
+    "time": 152.0,
+    "actor": "yy",
+    "target": "a",
+    "frame_idx": 304,
+    "raw_line": "yy a"
+  },
+  {
+    "type": "kill",
+    "time": 152.5,
+    "actor": ".",
+    "target": "T2m2",
+    "frame_idx": 305,
+    "raw_line": ". T2m2"
+  },
+  {
+    "type": "kill",
+    "time": 153.0,
+    "actor": "\u00a7",
+    "target": ",",
+    "frame_idx": 306,
+    "raw_line": "\u00a7 W212 ,"
+  },
+  {
+    "type": "kill",
+    "time": 153.5,
+    "actor": "Y",
+    "target": "12m",
+    "frame_idx": 307,
+    "raw_line": "Y 12m"
+  },
+  {
+    "type": "kill",
+    "time": 154.0,
+    "actor": "Sq",
+    "target": "\u2018",
+    "frame_idx": 308,
+    "raw_line": "Sq Qunz \u2018"
+  },
+  {
+    "type": "kill",
+    "time": 154.5,
+    "actor": "\u2014",
+    "target": "=i\u2018",
+    "frame_idx": 309,
+    "raw_line": "\u2014 =i\u2018"
+  },
+  {
+    "type": "kill",
+    "time": 155.0,
+    "actor": "}",
+    "target": "Qa",
+    "frame_idx": 310,
+    "raw_line": "} SY Qa"
+  },
+  {
+    "type": "kill",
+    "time": 155.5,
+    "actor": "&",
+    "target": "Vidz",
+    "frame_idx": 311,
+    "raw_line": "& Vidz"
+  },
+  {
+    "type": "kill",
+    "time": 156.5,
+    "actor": "PS",
+    "target": ".",
+    "frame_idx": 313,
+    "raw_line": "PS ayes ."
+  },
+  {
+    "type": "kill",
+    "time": 157.0,
+    "actor": "Vw",
+    "target": "0",
+    "frame_idx": 314,
+    "raw_line": "Vw oO\u201d 0"
+  },
+  {
+    "type": "kill",
+    "time": 157.5,
+    "actor": "aa",
+    "target": "\u00b0",
+    "frame_idx": 315,
+    "raw_line": "aa \u00b0"
+  },
+  {
+    "type": "kill",
+    "time": 159.0,
+    "actor": "~",
+    "target": "eS",
+    "frame_idx": 318,
+    "raw_line": "~ eS"
+  },
+  {
+    "type": "kill",
+    "time": 159.5,
+    "actor": "sS",
+    "target": "Vd",
+    "frame_idx": 319,
+    "raw_line": "sS Vd"
+  },
+  {
+    "type": "kill",
+    "time": 160.0,
+    "actor": "en",
+    "target": "Re",
+    "frame_idx": 320,
+    "raw_line": "en Re"
+  },
+  {
+    "type": "kill",
+    "time": 160.5,
+    "actor": "rs",
+    "target": "19M",
+    "frame_idx": 321,
+    "raw_line": "rs 19M"
+  },
+  {
+    "type": "kill",
+    "time": 161.0,
+    "actor": "X\\",
+    "target": "gun",
+    "frame_idx": 322,
+    "raw_line": "X\\ gun"
+  },
+  {
+    "type": "kill",
+    "time": 161.5,
+    "actor": "\u2014_\u2014",
+    "target": "iS",
+    "frame_idx": 323,
+    "raw_line": "\u2014_\u2014 iS"
+  },
+  {
+    "type": "kill",
+    "time": 164.5,
+    "actor": "_.",
+    "target": "\u00a34",
+    "frame_idx": 329,
+    "raw_line": "_. \u00a34"
+  },
+  {
+    "type": "kill",
+    "time": 166.0,
+    "actor": "1\u201c",
+    "target": "\u2122",
+    "frame_idx": 332,
+    "raw_line": "1\u201c Quer \u2122"
+  },
+  {
+    "type": "kill",
+    "time": 171.0,
+    "actor": "Pe",
+    "target": "}",
+    "frame_idx": 342,
+    "raw_line": "Pe }"
+  },
+  {
+    "type": "kill",
+    "time": 171.5,
+    "actor": "|",
+    "target": "\u2018",
+    "frame_idx": 343,
+    "raw_line": "| Zan \u2018"
+  },
+  {
+    "type": "kill",
+    "time": 172.0,
+    "actor": "aw",
+    "target": "1WRwe",
+    "frame_idx": 344,
+    "raw_line": "aw 1WRwe"
+  },
+  {
+    "type": "kill",
+    "time": 174.5,
+    "actor": "igen",
+    "target": "a",
+    "frame_idx": 349,
+    "raw_line": "igen a"
+  },
+  {
+    "type": "kill",
+    "time": 175.0,
+    "actor": "SN",
+    "target": "082",
+    "frame_idx": 350,
+    "raw_line": "SN 12 082"
+  },
+  {
+    "type": "kill",
+    "time": 175.5,
+    "actor": "tS",
+    "target": "1202",
+    "frame_idx": 351,
+    "raw_line": "tS 1202"
+  },
+  {
+    "type": "kill",
+    "time": 176.0,
+    "actor": "_",
+    "target": "1262",
+    "frame_idx": 352,
+    "raw_line": "_ . 1262"
+  },
+  {
+    "type": "kill",
+    "time": 176.5,
+    "actor": "\\",
+    "target": "\u2014",
+    "frame_idx": 353,
+    "raw_line": "\\ } \u2018 ? \u2014"
+  },
+  {
+    "type": "kill",
+    "time": 176.5,
+    "actor": "TN",
+    "target": "\u00b0",
+    "frame_idx": 353,
+    "raw_line": "TN 12m \u00b0"
+  },
+  {
+    "type": "kill",
+    "time": 177.0,
+    "actor": "PX",
+    "target": "1202",
+    "frame_idx": 354,
+    "raw_line": "PX 1202"
+  },
+  {
+    "type": "kill",
+    "time": 177.5,
+    "actor": "PX",
+    "target": "1262",
+    "frame_idx": 355,
+    "raw_line": "PX 1262"
+  },
+  {
+    "type": "kill",
+    "time": 178.0,
+    "actor": "1",
+    "target": "a",
+    "frame_idx": 356,
+    "raw_line": "1 a"
+  },
+  {
+    "type": "kill",
+    "time": 178.0,
+    "actor": "TN",
+    "target": "A",
+    "frame_idx": 356,
+    "raw_line": "TN Durie A"
+  },
+  {
+    "type": "kill",
+    "time": 178.5,
+    "actor": "GS",
+    "target": ":",
+    "frame_idx": 357,
+    "raw_line": "GS som: :"
+  },
+  {
+    "type": "kill",
+    "time": 179.0,
+    "actor": "PSS",
+    "target": "que",
+    "frame_idx": 358,
+    "raw_line": "PSS q que"
+  },
+  {
+    "type": "kill",
+    "time": 179.5,
+    "actor": "TN",
+    "target": "1D",
+    "frame_idx": 359,
+    "raw_line": "TN 1D"
+  },
+  {
+    "type": "kill",
+    "time": 180.0,
+    "actor": "-",
+    "target": ".",
+    "frame_idx": 360,
+    "raw_line": "- _ ."
+  },
+  {
+    "type": "kill",
+    "time": 180.0,
+    "actor": "\u2018aN",
+    "target": "VT",
+    "frame_idx": 360,
+    "raw_line": "\u2018aN VT"
+  },
+  {
+    "type": "kill",
+    "time": 180.5,
+    "actor": "AY",
+    "target": "igus",
+    "frame_idx": 361,
+    "raw_line": "AY igus"
+  },
+  {
+    "type": "kill",
+    "time": 181.0,
+    "actor": "CT",
+    "target": ")",
+    "frame_idx": 362,
+    "raw_line": "CT 1082 )"
+  },
+  {
+    "type": "kill",
+    "time": 181.5,
+    "actor": "A",
+    "target": "7:",
+    "frame_idx": 363,
+    "raw_line": "A 7:"
+  },
+  {
+    "type": "kill",
+    "time": 181.5,
+    "actor": "\\",
+    "target": "1Qm2",
+    "frame_idx": 363,
+    "raw_line": "\\ 1Qm2"
+  },
+  {
+    "type": "kill",
+    "time": 182.0,
+    "actor": "Q.",
+    "target": "}",
+    "frame_idx": 364,
+    "raw_line": "Q. 1Q wiz }"
+  },
+  {
+    "type": "kill",
+    "time": 183.5,
+    "actor": "|",
+    "target": "10m",
+    "frame_idx": 367,
+    "raw_line": "| 10m"
+  },
+  {
+    "type": "kill",
+    "time": 184.0,
+    "actor": ">",
+    "target": "N",
+    "frame_idx": 368,
+    "raw_line": "> N"
+  },
+  {
+    "type": "kill",
+    "time": 184.0,
+    "actor": "R",
+    "target": "Qmrz",
+    "frame_idx": 368,
+    "raw_line": "R Qmrz"
+  },
+  {
+    "type": "kill",
+    "time": 184.5,
+    "actor": "5B",
+    "target": "...",
+    "frame_idx": 369,
+    "raw_line": "5B ..."
+  },
+  {
+    "type": "kill",
+    "time": 185.0,
+    "actor": "4",
+    "target": "i,",
+    "frame_idx": 370,
+    "raw_line": "4 . i,"
+  },
+  {
+    "type": "kill",
+    "time": 185.0,
+    "actor": "3",
+    "target": "Pu",
+    "frame_idx": 370,
+    "raw_line": "3 Pu"
+  },
+  {
+    "type": "kill",
+    "time": 185.5,
+    "actor": "~A",
+    "target": "=",
+    "frame_idx": 371,
+    "raw_line": "~A Ju ="
+  },
+  {
+    "type": "kill",
+    "time": 186.0,
+    "actor": "rn",
+    "target": "oe",
+    "frame_idx": 372,
+    "raw_line": "rn oe"
+  },
+  {
+    "type": "kill",
+    "time": 187.0,
+    "actor": "X",
+    "target": "Jun",
+    "frame_idx": 374,
+    "raw_line": "X Jun"
+  },
+  {
+    "type": "kill",
+    "time": 187.5,
+    "actor": "&",
+    "target": "Gw2",
+    "frame_idx": 375,
+    "raw_line": "& Gw2"
+  },
+  {
+    "type": "kill",
+    "time": 188.0,
+    "actor": "OR",
+    "target": "gus",
+    "frame_idx": 376,
+    "raw_line": "OR gus"
+  },
+  {
+    "type": "kill",
+    "time": 191.0,
+    "actor": "~",
+    "target": "\u2014_",
+    "frame_idx": 382,
+    "raw_line": "~ \u2014_"
+  },
+  {
+    "type": "kill",
+    "time": 193.5,
+    "actor": "\u2014\u2014",
+    "target": "Sn",
+    "frame_idx": 387,
+    "raw_line": "\u2014\u2014 Sn"
+  },
+  {
+    "type": "kill",
+    "time": 195.5,
+    "actor": "_",
+    "target": "WQu2",
+    "frame_idx": 391,
+    "raw_line": "_ \u2014 WQu2"
+  },
+  {
+    "type": "kill",
+    "time": 197.5,
+    "actor": "ow",
+    "target": "12602",
+    "frame_idx": 395,
+    "raw_line": "ow 12602"
+  },
+  {
+    "type": "kill",
+    "time": 198.0,
+    "actor": "Span",
+    "target": "-",
+    "frame_idx": 396,
+    "raw_line": "Span -"
+  },
+  {
+    "type": "kill",
+    "time": 198.5,
+    "actor": "ma",
+    "target": "10m",
+    "frame_idx": 397,
+    "raw_line": "ma 10m"
+  },
+  {
+    "type": "kill",
+    "time": 199.5,
+    "actor": ">",
+    "target": "ae",
+    "frame_idx": 399,
+    "raw_line": "> ae"
+  },
+  {
+    "type": "kill",
+    "time": 201.5,
+    "actor": "_t",
+    "target": "=",
+    "frame_idx": 403,
+    "raw_line": "_t . ="
+  },
+  {
+    "type": "kill",
+    "time": 201.5,
+    "actor": "X",
+    "target": "TO",
+    "frame_idx": 403,
+    "raw_line": "X TO"
+  },
+  {
+    "type": "kill",
+    "time": 202.0,
+    "actor": "a",
+    "target": "102",
+    "frame_idx": 404,
+    "raw_line": "a 102"
+  },
+  {
+    "type": "kill",
+    "time": 203.0,
+    "actor": "\u201cOS",
+    "target": "Quiz",
+    "frame_idx": 406,
+    "raw_line": "\u201cOS Quiz"
+  },
+  {
+    "type": "kill",
+    "time": 203.5,
+    "actor": "ge",
+    "target": "G2",
+    "frame_idx": 407,
+    "raw_line": "ge G2"
+  },
+  {
+    "type": "kill",
+    "time": 204.0,
+    "actor": "mM",
+    "target": "Que",
+    "frame_idx": 408,
+    "raw_line": "mM Que"
+  },
+  {
+    "type": "kill",
+    "time": 205.0,
+    "actor": "J",
+    "target": "Qwin",
+    "frame_idx": 410,
+    "raw_line": "J ~  Qwin"
+  },
+  {
+    "type": "kill",
+    "time": 205.5,
+    "actor": "NPB",
+    "target": "o",
+    "frame_idx": 411,
+    "raw_line": "NPB o"
+  },
+  {
+    "type": "kill",
+    "time": 205.5,
+    "actor": ">",
+    "target": "Qur2",
+    "frame_idx": 411,
+    "raw_line": "> Qur2"
+  },
+  {
+    "type": "kill",
+    "time": 206.0,
+    "actor": "-",
+    "target": "\u201c",
+    "frame_idx": 412,
+    "raw_line": "- \u201c"
+  },
+  {
+    "type": "kill",
+    "time": 206.0,
+    "actor": ".",
+    "target": "oo",
+    "frame_idx": 412,
+    "raw_line": ". oo"
+  },
+  {
+    "type": "kill",
+    "time": 206.5,
+    "actor": "a.",
+    "target": "Qwarz",
+    "frame_idx": 413,
+    "raw_line": "a. Qwarz"
+  },
+  {
+    "type": "kill",
+    "time": 207.0,
+    "actor": "BR",
+    "target": ":",
+    "frame_idx": 414,
+    "raw_line": "BR gun ; :"
+  },
+  {
+    "type": "kill",
+    "time": 207.5,
+    "actor": "_",
+    "target": "N",
+    "frame_idx": 415,
+    "raw_line": "_ N"
+  },
+  {
+    "type": "kill",
+    "time": 207.5,
+    "actor": "rs",
+    "target": "Quar2",
+    "frame_idx": 415,
+    "raw_line": "rs Quar2"
+  },
+  {
+    "type": "kill",
+    "time": 208.0,
+    "actor": "rg",
+    "target": "Qua",
+    "frame_idx": 416,
+    "raw_line": "rg Qua"
+  },
+  {
+    "type": "kill",
+    "time": 209.0,
+    "actor": ".",
+    "target": "\u00bb",
+    "frame_idx": 418,
+    "raw_line": ". \u00bb"
+  },
+  {
+    "type": "kill",
+    "time": 209.0,
+    "actor": "ink",
+    "target": "Qiarz",
+    "frame_idx": 418,
+    "raw_line": "ink Qiarz"
+  },
+  {
+    "type": "kill",
+    "time": 209.5,
+    "actor": "ee",
+    "target": ":",
+    "frame_idx": 419,
+    "raw_line": "ee :"
+  },
+  {
+    "type": "kill",
+    "time": 210.0,
+    "actor": "eA",
+    "target": ",",
+    "frame_idx": 420,
+    "raw_line": "eA Qinr2 ,"
+  },
+  {
+    "type": "kill",
+    "time": 210.5,
+    "actor": "8",
+    "target": "Qur2",
+    "frame_idx": 421,
+    "raw_line": "8 Qur2"
+  },
+  {
+    "type": "kill",
+    "time": 211.0,
+    "actor": "TR",
+    "target": "Qu",
+    "frame_idx": 422,
+    "raw_line": "TR Qu"
+  },
+  {
+    "type": "kill",
+    "time": 211.5,
+    "actor": "a",
+    "target": "ON",
+    "frame_idx": 423,
+    "raw_line": "a ~~ ON"
+  },
+  {
+    "type": "kill",
+    "time": 211.5,
+    "actor": "m\u2122,",
+    "target": "Quire",
+    "frame_idx": 423,
+    "raw_line": "m\u2122, Quire"
+  },
+  {
+    "type": "kill",
+    "time": 212.0,
+    "actor": ">",
+    "target": "2",
+    "frame_idx": 424,
+    "raw_line": "> | 2"
+  },
+  {
+    "type": "kill",
+    "time": 212.5,
+    "actor": "pe",
+    "target": "|",
+    "frame_idx": 425,
+    "raw_line": "pe NS |"
+  },
+  {
+    "type": "kill",
+    "time": 213.0,
+    "actor": "_",
+    "target": "ae",
+    "frame_idx": 426,
+    "raw_line": "_ ae"
+  },
+  {
+    "type": "kill",
+    "time": 214.0,
+    "actor": "a,",
+    "target": "CE",
+    "frame_idx": 428,
+    "raw_line": "a, CE"
+  },
+  {
+    "type": "kill",
+    "time": 214.5,
+    "actor": "wy",
+    "target": "\u201c",
+    "frame_idx": 429,
+    "raw_line": "wy \u201c"
+  },
+  {
+    "type": "kill",
+    "time": 217.5,
+    "actor": "m.",
+    "target": "7",
+    "frame_idx": 435,
+    "raw_line": "m. | 7"
+  },
+  {
+    "type": "kill",
+    "time": 218.5,
+    "actor": "|",
+    "target": "\u201c",
+    "frame_idx": 437,
+    "raw_line": "| a \u201c"
+  },
+  {
+    "type": "kill",
+    "time": 219.0,
+    "actor": "\u00b0",
+    "target": "DSar",
+    "frame_idx": 438,
+    "raw_line": "\u00b0 . DSar"
+  },
+  {
+    "type": "kill",
+    "time": 219.5,
+    "actor": "\u2014~!",
+    "target": "fh",
+    "frame_idx": 439,
+    "raw_line": "\u2014~! oon fh"
+  },
+  {
+    "type": "kill",
+    "time": 221.0,
+    "actor": "nyo",
+    "target": "Worcs",
+    "frame_idx": 442,
+    "raw_line": "nyo Worcs"
+  },
+  {
+    "type": "kill",
+    "time": 221.5,
+    "actor": "am",
+    "target": "23a)",
+    "frame_idx": 443,
+    "raw_line": "am bh 23a)"
+  },
+  {
+    "type": "kill",
+    "time": 222.0,
+    "actor": "\\",
+    "target": "16m",
+    "frame_idx": 444,
+    "raw_line": "\\ 16m"
+  },
+  {
+    "type": "kill",
+    "time": 222.5,
+    "actor": ".",
+    "target": "TG",
+    "frame_idx": 445,
+    "raw_line": ". X TG we"
+  },
+  {
+    "type": "kill",
+    "time": 223.0,
+    "actor": ".",
+    "target": "1S",
+    "frame_idx": 446,
+    "raw_line": ". 1S"
+  },
+  {
+    "type": "kill",
+    "time": 223.5,
+    "actor": ":",
+    "target": "Give",
+    "frame_idx": 447,
+    "raw_line": ": 5 Give"
+  },
+  {
+    "type": "kill",
+    "time": 224.0,
+    "actor": "TTR",
+    "target": "152",
+    "frame_idx": 448,
+    "raw_line": "TTR 152"
+  },
+  {
+    "type": "kill",
+    "time": 224.5,
+    "actor": "\u201cT3",
+    "target": "qGiws",
+    "frame_idx": 449,
+    "raw_line": "\u201cT3 qGiws"
+  },
+  {
+    "type": "kill",
+    "time": 225.0,
+    "actor": "\"4",
+    "target": "Gua",
+    "frame_idx": 450,
+    "raw_line": "\"4 Gua"
+  },
+  {
+    "type": "kill",
+    "time": 225.5,
+    "actor": "ae",
+    "target": "PAT",
+    "frame_idx": 451,
+    "raw_line": "ae PAT"
+  },
+  {
+    "type": "kill",
+    "time": 226.0,
+    "actor": "Tl}",
+    "target": "T3425",
+    "frame_idx": 452,
+    "raw_line": "Tl} T3425"
+  },
+  {
+    "type": "kill",
+    "time": 226.5,
+    "actor": "\"TS",
+    "target": "Ques",
+    "frame_idx": 453,
+    "raw_line": "\"TS 4 Ques"
+  },
+  {
+    "type": "kill",
+    "time": 227.0,
+    "actor": "\u201cNF",
+    "target": "Qur",
+    "frame_idx": 454,
+    "raw_line": "\u201cNF Qur"
+  },
+  {
+    "type": "kill",
+    "time": 227.5,
+    "actor": "-",
+    "target": "VDiwes",
+    "frame_idx": 455,
+    "raw_line": "- N VDiwes"
+  },
+  {
+    "type": "kill",
+    "time": 228.0,
+    "actor": "oy",
+    "target": "Bus",
+    "frame_idx": 456,
+    "raw_line": "oy Bus"
+  },
+  {
+    "type": "kill",
+    "time": 229.0,
+    "actor": "T.!.",
+    "target": "Bua",
+    "frame_idx": 458,
+    "raw_line": "T.!. Bua"
+  },
+  {
+    "type": "kill",
+    "time": 230.5,
+    "actor": "~\u2014s",
+    "target": "'e",
+    "frame_idx": 461,
+    "raw_line": "~\u2014s 'e"
+  },
+  {
+    "type": "kill",
+    "time": 231.5,
+    "actor": "\u201c3",
+    "target": "wis",
+    "frame_idx": 463,
+    "raw_line": "\u201c3 25 wis"
+  },
+  {
+    "type": "kill",
+    "time": 232.0,
+    "actor": "7",
+    "target": "=",
+    "frame_idx": 464,
+    "raw_line": "7 = - ="
+  },
+  {
+    "type": "kill",
+    "time": 232.5,
+    "actor": ";",
+    "target": "25a",
+    "frame_idx": 465,
+    "raw_line": "; ~ 25a"
+  },
+  {
+    "type": "kill",
+    "time": 233.0,
+    "actor": ":",
+    "target": "25m",
+    "frame_idx": 466,
+    "raw_line": ": 25m"
+  },
+  {
+    "type": "kill",
+    "time": 233.5,
+    "actor": "oo",
+    "target": "ie",
+    "frame_idx": 467,
+    "raw_line": "oo Qh ie"
+  },
+  {
+    "type": "kill",
+    "time": 234.0,
+    "actor": "a",
+    "target": "25s",
+    "frame_idx": 468,
+    "raw_line": "a 25s"
+  },
+  {
+    "type": "kill",
+    "time": 234.5,
+    "actor": "id",
+    "target": "N",
+    "frame_idx": 469,
+    "raw_line": "id N"
+  },
+  {
+    "type": "kill",
+    "time": 234.5,
+    "actor": "-",
+    "target": "nis",
+    "frame_idx": 469,
+    "raw_line": "- 25 nis"
+  },
+  {
+    "type": "kill",
+    "time": 235.0,
+    "actor": "be",
+    "target": "N",
+    "frame_idx": 470,
+    "raw_line": "be ad \u2018 N"
+  },
+  {
+    "type": "kill",
+    "time": 235.0,
+    "actor": "~~",
+    "target": "ws",
+    "frame_idx": 470,
+    "raw_line": "~~ 26 ws"
+  },
+  {
+    "type": "kill",
+    "time": 236.0,
+    "actor": ")",
+    "target": "ARR",
+    "frame_idx": 472,
+    "raw_line": ") ARR"
+  },
+  {
+    "type": "kill",
+    "time": 236.0,
+    "actor": "~",
+    "target": "Q5ina",
+    "frame_idx": 472,
+    "raw_line": "~ +, Q5ina"
+  },
+  {
+    "type": "kill",
+    "time": 236.5,
+    "actor": "4",
+    "target": "x",
+    "frame_idx": 473,
+    "raw_line": "4 x"
+  },
+  {
+    "type": "kill",
+    "time": 236.5,
+    "actor": "S95",
+    "target": "utes",
+    "frame_idx": 473,
+    "raw_line": "S95 utes"
+  },
+  {
+    "type": "kill",
+    "time": 237.0,
+    "actor": "25",
+    "target": "wiz",
+    "frame_idx": 474,
+    "raw_line": "25 wiz"
+  },
+  {
+    "type": "kill",
+    "time": 237.5,
+    "actor": "~",
+    "target": "QGurz",
+    "frame_idx": 475,
+    "raw_line": "~  QGurz"
+  },
+  {
+    "type": "kill",
+    "time": 238.0,
+    "actor": ".",
+    "target": "QG5iiaw",
+    "frame_idx": 476,
+    "raw_line": ". QG5iiaw"
+  },
+  {
+    "type": "kill",
+    "time": 238.5,
+    "actor": "\u2014",
+    "target": "25m",
+    "frame_idx": 477,
+    "raw_line": "\u2014 25m"
+  },
+  {
+    "type": "kill",
+    "time": 239.5,
+    "actor": "\u201cTS",
+    "target": "25m",
+    "frame_idx": 479,
+    "raw_line": "\u201cTS 25m"
+  },
+  {
+    "type": "kill",
+    "time": 240.0,
+    "actor": "\u201cnw",
+    "target": ".",
+    "frame_idx": 480,
+    "raw_line": "\u201cnw ."
+  },
+  {
+    "type": "kill",
+    "time": 240.0,
+    "actor": "o",
+    "target": "25m",
+    "frame_idx": 480,
+    "raw_line": "o \u2014 25m"
+  },
+  {
+    "type": "kill",
+    "time": 240.5,
+    "actor": "Lt",
+    "target": "fied",
+    "frame_idx": 481,
+    "raw_line": "Lt fied"
+  },
+  {
+    "type": "kill",
+    "time": 241.0,
+    "actor": "3",
+    "target": "25m",
+    "frame_idx": 482,
+    "raw_line": "3 25m"
+  },
+  {
+    "type": "kill",
+    "time": 242.0,
+    "actor": "uy",
+    "target": "25",
+    "frame_idx": 484,
+    "raw_line": "uy 25"
+  },
+  {
+    "type": "kill",
+    "time": 242.5,
+    "actor": "a",
+    "target": "25a",
+    "frame_idx": 485,
+    "raw_line": "a 25a"
+  },
+  {
+    "type": "kill",
+    "time": 243.0,
+    "actor": ",",
+    "target": "25ue",
+    "frame_idx": 486,
+    "raw_line": ", 25ue"
+  },
+  {
+    "type": "kill",
+    "time": 243.5,
+    "actor": ">",
+    "target": "Dhyne",
+    "frame_idx": 487,
+    "raw_line": "> Dhyne"
+  },
+  {
+    "type": "kill",
+    "time": 244.0,
+    "actor": "Ta",
+    "target": "20K",
+    "frame_idx": 488,
+    "raw_line": "Ta 20K"
+  },
+  {
+    "type": "kill",
+    "time": 244.5,
+    "actor": "TN",
+    "target": "ques",
+    "frame_idx": 489,
+    "raw_line": "TN ques"
+  },
+  {
+    "type": "kill",
+    "time": 245.0,
+    "actor": "am",
+    "target": "FCG",
+    "frame_idx": 490,
+    "raw_line": "am FCG"
+  },
+  {
+    "type": "kill",
+    "time": 246.0,
+    "actor": "Te",
+    "target": "ws",
+    "frame_idx": 492,
+    "raw_line": "Te TZ ws"
+  },
+  {
+    "type": "kill",
+    "time": 247.0,
+    "actor": "\\.",
+    "target": "wes",
+    "frame_idx": 494,
+    "raw_line": "\\. V3 wes"
+  },
+  {
+    "type": "kill",
+    "time": 247.5,
+    "actor": "To",
+    "target": "132s",
+    "frame_idx": 495,
+    "raw_line": "To 132s"
+  },
+  {
+    "type": "kill",
+    "time": 248.0,
+    "actor": "<1",
+    "target": "Qwe",
+    "frame_idx": 496,
+    "raw_line": "<1 Qwe"
+  },
+  {
+    "type": "kill",
+    "time": 248.5,
+    "actor": "oN",
+    "target": "Burs",
+    "frame_idx": 497,
+    "raw_line": "oN Burs"
+  },
+  {
+    "type": "kill",
+    "time": 249.5,
+    "actor": ">",
+    "target": "Lo",
+    "frame_idx": 499,
+    "raw_line": "> Lo"
+  },
+  {
+    "type": "kill",
+    "time": 250.0,
+    "actor": "a",
+    "target": "\\",
+    "frame_idx": 500,
+    "raw_line": "a \\"
+  },
+  {
+    "type": "kill",
+    "time": 250.5,
+    "actor": "_",
+    "target": "\u2014\u2014~",
+    "frame_idx": 501,
+    "raw_line": "_ \u2014\u2014~"
+  },
+  {
+    "type": "kill",
+    "time": 253.0,
+    "actor": "'",
+    "target": "was",
+    "frame_idx": 506,
+    "raw_line": "' N25 was"
+  },
+  {
+    "type": "kill",
+    "time": 253.5,
+    "actor": ">",
+    "target": "(lO",
+    "frame_idx": 507,
+    "raw_line": "> \u2014l (lO"
+  },
+  {
+    "type": "kill",
+    "time": 254.5,
+    "actor": "a",
+    "target": "Wa",
+    "frame_idx": 509,
+    "raw_line": "a Wa"
+  },
+  {
+    "type": "kill",
+    "time": 256.5,
+    "actor": ">\u00bb",
+    "target": "\u201ca",
+    "frame_idx": 513,
+    "raw_line": ">\u00bb \u201ca"
+  },
+  {
+    "type": "kill",
+    "time": 257.5,
+    "actor": "ih.",
+    "target": "ae",
+    "frame_idx": 515,
+    "raw_line": "ih. ae"
+  },
+  {
+    "type": "kill",
+    "time": 259.5,
+    "actor": "\u00a2",
+    "target": "ines",
+    "frame_idx": 519,
+    "raw_line": "\u00a2 ZH ines"
+  },
+  {
+    "type": "kill",
+    "time": 260.5,
+    "actor": "~~",
+    "target": "252",
+    "frame_idx": 521,
+    "raw_line": "~~ 252"
+  },
+  {
+    "type": "kill",
+    "time": 261.0,
+    "actor": "uo",
+    "target": "m2",
+    "frame_idx": 522,
+    "raw_line": "uo 25 m2"
+  },
+  {
+    "type": "kill",
+    "time": 261.5,
+    "actor": "FP",
+    "target": "@",
+    "frame_idx": 523,
+    "raw_line": "FP @"
+  },
+  {
+    "type": "kill",
+    "time": 262.0,
+    "actor": "~",
+    "target": "Le",
+    "frame_idx": 524,
+    "raw_line": "~ s 2 Le"
+  },
+  {
+    "type": "kill",
+    "time": 263.0,
+    "actor": "a>",
+    "target": "|",
+    "frame_idx": 526,
+    "raw_line": "a> |"
+  },
+  {
+    "type": "kill",
+    "time": 264.0,
+    "actor": ".",
+    "target": "_",
+    "frame_idx": 528,
+    "raw_line": ". _"
+  },
+  {
+    "type": "kill",
+    "time": 265.0,
+    "actor": "ca",
+    "target": "st",
+    "frame_idx": 530,
+    "raw_line": "ca st"
+  },
+  {
+    "type": "kill",
+    "time": 265.0,
+    "actor": "XY",
+    "target": "I...",
+    "frame_idx": 530,
+    "raw_line": "XY 25 ine I..."
+  },
+  {
+    "type": "kill",
+    "time": 266.0,
+    "actor": "\u2014",
+    "target": "\u2014",
+    "frame_idx": 532,
+    "raw_line": "\u2014 #8 \u2014"
+  },
+  {
+    "type": "kill",
+    "time": 269.5,
+    "actor": "TS!",
+    "target": "\u2014",
+    "frame_idx": 539,
+    "raw_line": "TS! me & | \u2014"
+  },
+  {
+    "type": "kill",
+    "time": 270.0,
+    "actor": "\u2014",
+    "target": "25m",
+    "frame_idx": 540,
+    "raw_line": "\u2014 \\ 25m"
+  },
+  {
+    "type": "kill",
+    "time": 270.5,
+    "actor": "Qh",
+    "target": "us",
+    "frame_idx": 541,
+    "raw_line": "Qh us"
+  },
+  {
+    "type": "kill",
+    "time": 271.0,
+    "actor": "25",
+    "target": "ies",
+    "frame_idx": 542,
+    "raw_line": "25 ies"
+  },
+  {
+    "type": "kill",
+    "time": 273.0,
+    "actor": "ey",
+    "target": "200",
+    "frame_idx": 546,
+    "raw_line": "ey y 200"
+  },
+  {
+    "type": "kill",
+    "time": 273.5,
+    "actor": "oe",
+    "target": "wis",
+    "frame_idx": 547,
+    "raw_line": "oe 19 wis"
+  },
+  {
+    "type": "kill",
+    "time": 274.5,
+    "actor": ".",
+    "target": "Thine",
+    "frame_idx": 549,
+    "raw_line": ". Thine"
+  },
+  {
+    "type": "kill",
+    "time": 275.0,
+    "actor": ".",
+    "target": "Thm",
+    "frame_idx": 550,
+    "raw_line": ". me Thm"
+  },
+  {
+    "type": "kill",
+    "time": 275.5,
+    "actor": ">.",
+    "target": "DT",
+    "frame_idx": 551,
+    "raw_line": ">. DT"
+  },
+  {
+    "type": "kill",
+    "time": 276.0,
+    "actor": "\u201cTN",
+    "target": "Qunas",
+    "frame_idx": 552,
+    "raw_line": "\u201cTN Qunas"
+  },
+  {
+    "type": "kill",
+    "time": 276.5,
+    "actor": "ee",
+    "target": ".",
+    "frame_idx": 553,
+    "raw_line": "ee ."
+  },
+  {
+    "type": "kill",
+    "time": 277.0,
+    "actor": "_",
+    "target": "Fi!",
+    "frame_idx": 554,
+    "raw_line": "_ mm. Fi!"
+  },
+  {
+    "type": "kill",
+    "time": 278.0,
+    "actor": "~~",
+    "target": "Si.",
+    "frame_idx": 556,
+    "raw_line": "~~ Si."
+  },
+  {
+    "type": "kill",
+    "time": 278.5,
+    "actor": "XQ",
+    "target": "-",
+    "frame_idx": 557,
+    "raw_line": "XQ Gp. -"
+  },
+  {
+    "type": "kill",
+    "time": 279.5,
+    "actor": "i,",
+    "target": "\u201can",
+    "frame_idx": 559,
+    "raw_line": "i, \u201can"
+  },
+  {
+    "type": "kill",
+    "time": 281.0,
+    "actor": "r",
+    "target": "1",
+    "frame_idx": 562,
+    "raw_line": "r 1"
+  },
+  {
+    "type": "kill",
+    "time": 281.0,
+    "actor": ".",
+    "target": "s",
+    "frame_idx": 562,
+    "raw_line": ". s"
+  },
+  {
+    "type": "kill",
+    "time": 281.5,
+    "actor": "\u2014",
+    "target": "wa",
+    "frame_idx": 563,
+    "raw_line": "\u2014 wa"
+  },
+  {
+    "type": "kill",
+    "time": 282.5,
+    "actor": "ae",
+    "target": "|",
+    "frame_idx": 565,
+    "raw_line": "ae |"
+  },
+  {
+    "type": "kill",
+    "time": 284.0,
+    "actor": "_\u2014,",
+    "target": "~",
+    "frame_idx": 568,
+    "raw_line": "_\u2014, ~"
+  },
+  {
+    "type": "kill",
+    "time": 285.0,
+    "actor": "we",
+    "target": "|",
+    "frame_idx": 570,
+    "raw_line": "we = |"
+  },
+  {
+    "type": "kill",
+    "time": 286.0,
+    "actor": ".",
+    "target": "25ers",
+    "frame_idx": 572,
+    "raw_line": ". _ 25ers"
+  },
+  {
+    "type": "kill",
+    "time": 287.5,
+    "actor": "j",
+    "target": "\u201cw\u2014",
+    "frame_idx": 575,
+    "raw_line": "j \u201cw\u2014"
+  },
+  {
+    "type": "kill",
+    "time": 287.5,
+    "actor": "+",
+    "target": "m2",
+    "frame_idx": 575,
+    "raw_line": "+ Dy m2"
+  },
+  {
+    "type": "kill",
+    "time": 288.5,
+    "actor": "\u2014",
+    "target": "of",
+    "frame_idx": 577,
+    "raw_line": "\u2014 of"
+  },
+  {
+    "type": "kill",
+    "time": 289.0,
+    "actor": "-",
+    "target": "86S",
+    "frame_idx": 578,
+    "raw_line": "- 86S"
+  },
+  {
+    "type": "kill",
+    "time": 289.5,
+    "actor": "W265",
+    "target": "3",
+    "frame_idx": 579,
+    "raw_line": "W265 s 3"
+  },
+  {
+    "type": "kill",
+    "time": 290.0,
+    "actor": "o-",
+    "target": "*.",
+    "frame_idx": 580,
+    "raw_line": "o- *."
+  },
+  {
+    "type": "kill",
+    "time": 292.0,
+    "actor": "hj",
+    "target": "ee",
+    "frame_idx": 584,
+    "raw_line": "hj ee"
+  },
+  {
+    "type": "kill",
+    "time": 294.0,
+    "actor": "tess",
+    "target": "2",
+    "frame_idx": 588,
+    "raw_line": "tess 2"
+  },
+  {
+    "type": "kill",
+    "time": 294.5,
+    "actor": "4",
+    "target": "-",
+    "frame_idx": 589,
+    "raw_line": "4 -"
+  },
+  {
+    "type": "kill",
+    "time": 294.5,
+    "actor": "be",
+    "target": "<",
+    "frame_idx": 589,
+    "raw_line": "be 2Rues <"
+  },
+  {
+    "type": "kill",
+    "time": 295.0,
+    "actor": "<=",
+    "target": "*e",
+    "frame_idx": 590,
+    "raw_line": "<= 2563, \u201c *e"
+  },
+  {
+    "type": "kill",
+    "time": 295.5,
+    "actor": "we",
+    "target": "was",
+    "frame_idx": 591,
+    "raw_line": "we 25 was"
+  },
+  {
+    "type": "kill",
+    "time": 296.0,
+    "actor": "~~",
+    "target": "QHhine",
+    "frame_idx": 592,
+    "raw_line": "~~ QHhine"
+  },
+  {
+    "type": "kill",
+    "time": 298.5,
+    "actor": "~",
+    "target": "25ua",
+    "frame_idx": 597,
+    "raw_line": "~ 25ua"
+  },
+  {
+    "type": "kill",
+    "time": 299.0,
+    "actor": "san",
+    "target": "\u201c=",
+    "frame_idx": 598,
+    "raw_line": "san 8 \u201c="
+  },
+  {
+    "type": "kill",
+    "time": 299.5,
+    "actor": "Hy",
+    "target": "\u201cee",
+    "frame_idx": 599,
+    "raw_line": "Hy oun | _ \u201cee"
+  },
+  {
+    "type": "kill",
+    "time": 300.0,
+    "actor": "A",
+    "target": "be",
+    "frame_idx": 600,
+    "raw_line": "A san oy be"
+  },
+  {
+    "type": "kill",
+    "time": 300.5,
+    "actor": "m",
+    "target": "ea",
+    "frame_idx": 601,
+    "raw_line": "m ogun | os ea"
+  },
+  {
+    "type": "kill",
+    "time": 301.0,
+    "actor": "gun",
+    "target": "Te",
+    "frame_idx": 602,
+    "raw_line": "gun oy Te"
+  },
+  {
+    "type": "kill",
+    "time": 301.5,
+    "actor": "NY",
+    "target": "ie",
+    "frame_idx": 603,
+    "raw_line": "NY 25 m2 \u00ab ie"
+  },
+  {
+    "type": "kill",
+    "time": 302.5,
+    "actor": ")",
+    "target": "FF\u201d",
+    "frame_idx": 605,
+    "raw_line": ") FF\u201d"
+  },
+  {
+    "type": "kill",
+    "time": 302.5,
+    "actor": "2.",
+    "target": "25a",
+    "frame_idx": 605,
+    "raw_line": "2. 25a"
+  },
+  {
+    "type": "kill",
+    "time": 303.0,
+    "actor": "bs",
+    "target": "-",
+    "frame_idx": 606,
+    "raw_line": "bs -"
+  },
+  {
+    "type": "kill",
+    "time": 303.0,
+    "actor": "\u2014_",
+    "target": "wn",
+    "frame_idx": 606,
+    "raw_line": "\u2014_ wn"
+  },
+  {
+    "type": "kill",
+    "time": 305.0,
+    "actor": "ma...",
+    "target": ",",
+    "frame_idx": 610,
+    "raw_line": "ma... ,"
+  },
+  {
+    "type": "kill",
+    "time": 306.5,
+    "actor": "~",
+    "target": "QD",
+    "frame_idx": 613,
+    "raw_line": "~ . QD"
+  },
+  {
+    "type": "kill",
+    "time": 307.0,
+    "actor": "TT.",
+    "target": "25",
+    "frame_idx": 614,
+    "raw_line": "TT. 19 25"
+  },
+  {
+    "type": "kill",
+    "time": 307.5,
+    "actor": "p",
+    "target": "OR",
+    "frame_idx": 615,
+    "raw_line": "p OR"
+  },
+  {
+    "type": "kill",
+    "time": 308.5,
+    "actor": ":",
+    "target": "T6808",
+    "frame_idx": 617,
+    "raw_line": ": T6808"
+  },
+  {
+    "type": "kill",
+    "time": 309.0,
+    "actor": "aw",
+    "target": "ie",
+    "frame_idx": 618,
+    "raw_line": "aw 16 ie"
+  },
+  {
+    "type": "kill",
+    "time": 310.0,
+    "actor": "\u2014",
+    "target": "16m",
+    "frame_idx": 620,
+    "raw_line": "\u2014 16m"
+  },
+  {
+    "type": "kill",
+    "time": 310.5,
+    "actor": ".",
+    "target": "160%",
+    "frame_idx": 621,
+    "raw_line": ". 160%"
+  },
+  {
+    "type": "kill",
+    "time": 311.0,
+    "actor": "TR",
+    "target": "Ques",
+    "frame_idx": 622,
+    "raw_line": "TR Ques"
+  },
+  {
+    "type": "kill",
+    "time": 311.5,
+    "actor": "ij",
+    "target": "_",
+    "frame_idx": 623,
+    "raw_line": "ij an 4.0) _"
+  },
+  {
+    "type": "kill",
+    "time": 312.5,
+    "actor": "a",
+    "target": "ed",
+    "frame_idx": 625,
+    "raw_line": "a ed"
+  },
+  {
+    "type": "kill",
+    "time": 314.0,
+    "actor": "~",
+    "target": ">",
+    "frame_idx": 628,
+    "raw_line": "~ 25m >"
+  },
+  {
+    "type": "kill",
+    "time": 314.5,
+    "actor": "be",
+    "target": "Od",
+    "frame_idx": 629,
+    "raw_line": "be Od"
+  },
+  {
+    "type": "kill",
+    "time": 314.5,
+    "actor": "\u201c7",
+    "target": "aves",
+    "frame_idx": 629,
+    "raw_line": "\u201c7 9B aves"
+  },
+  {
+    "type": "kill",
+    "time": 315.0,
+    "actor": "\u201cTs",
+    "target": "\\",
+    "frame_idx": 630,
+    "raw_line": "\u201cTs 252 \\"
+  },
+  {
+    "type": "kill",
+    "time": 315.5,
+    "actor": "ae",
+    "target": "was",
+    "frame_idx": 631,
+    "raw_line": "ae 25 was"
+  },
+  {
+    "type": "kill",
+    "time": 316.5,
+    "actor": "~",
+    "target": "QDGwe",
+    "frame_idx": 633,
+    "raw_line": "~ 2 QDGwe"
+  },
+  {
+    "type": "kill",
+    "time": 317.0,
+    "actor": "-",
+    "target": "25m",
+    "frame_idx": 634,
+    "raw_line": "- XK 25m"
+  },
+  {
+    "type": "kill",
+    "time": 318.5,
+    "actor": "-",
+    "target": "a",
+    "frame_idx": 637,
+    "raw_line": "- a"
+  },
+  {
+    "type": "kill",
+    "time": 319.0,
+    "actor": "25",
+    "target": "*",
+    "frame_idx": 638,
+    "raw_line": "25 us \u2018 *"
+  },
+  {
+    "type": "kill",
+    "time": 321.5,
+    "actor": "\u2014_",
+    "target": "=a",
+    "frame_idx": 643,
+    "raw_line": "\u2014_ =a"
+  },
+  {
+    "type": "kill",
+    "time": 323.5,
+    "actor": "\\",
+    "target": "m2",
+    "frame_idx": 647,
+    "raw_line": "\\ 25 m2"
+  },
+  {
+    "type": "kill",
+    "time": 324.5,
+    "actor": ".",
+    "target": "uz",
+    "frame_idx": 649,
+    "raw_line": ". 25 uz"
+  },
+  {
+    "type": "kill",
+    "time": 325.0,
+    "actor": "\u201c.",
+    "target": "iz",
+    "frame_idx": 650,
+    "raw_line": "\u201c. D5 iz"
+  },
+  {
+    "type": "kill",
+    "time": 325.5,
+    "actor": "i",
+    "target": "ioe",
+    "frame_idx": 651,
+    "raw_line": "i id ioe"
+  },
+  {
+    "type": "kill",
+    "time": 325.5,
+    "actor": "+",
+    "target": "25x",
+    "frame_idx": 651,
+    "raw_line": "+ 25x"
+  },
+  {
+    "type": "kill",
+    "time": 326.5,
+    "actor": ".",
+    "target": "25a",
+    "frame_idx": 653,
+    "raw_line": ". 25a"
+  },
+  {
+    "type": "kill",
+    "time": 327.0,
+    "actor": "\\",
+    "target": "_\u2014\u2014-",
+    "frame_idx": 654,
+    "raw_line": "\\ gees _\u2014\u2014-"
+  },
+  {
+    "type": "kill",
+    "time": 327.5,
+    "actor": "\u201c*",
+    "target": "96s",
+    "frame_idx": 655,
+    "raw_line": "\u201c* 96s"
+  },
+  {
+    "type": "kill",
+    "time": 328.0,
+    "actor": "~",
+    "target": "252",
+    "frame_idx": 656,
+    "raw_line": "~ \\ 252"
+  },
+  {
+    "type": "kill",
+    "time": 328.5,
+    "actor": "NL",
+    "target": "Dhwe",
+    "frame_idx": 657,
+    "raw_line": "NL Dhwe"
+  },
+  {
+    "type": "kill",
+    "time": 331.0,
+    "actor": "7.",
+    "target": "%",
+    "frame_idx": 662,
+    "raw_line": "7. %"
+  },
+  {
+    "type": "kill",
+    "time": 331.5,
+    "actor": ".",
+    "target": "is",
+    "frame_idx": 663,
+    "raw_line": ". is"
+  },
+  {
+    "type": "kill",
+    "time": 334.0,
+    "actor": "BR",
+    "target": ",",
+    "frame_idx": 668,
+    "raw_line": "BR 2582 - ,"
+  },
+  {
+    "type": "kill",
+    "time": 334.5,
+    "actor": "Me",
+    "target": "UC",
+    "frame_idx": 669,
+    "raw_line": "Me osun | UC"
+  },
+  {
+    "type": "kill",
+    "time": 335.0,
+    "actor": "-",
+    "target": "N",
+    "frame_idx": 670,
+    "raw_line": "- N"
+  },
+  {
+    "type": "kill",
+    "time": 335.5,
+    "actor": ".",
+    "target": "2G",
+    "frame_idx": 671,
+    "raw_line": ". . 2G"
+  },
+  {
+    "type": "kill",
+    "time": 336.0,
+    "actor": "aN",
+    "target": "ies",
+    "frame_idx": 672,
+    "raw_line": "aN 25 ies"
+  },
+  {
+    "type": "kill",
+    "time": 337.0,
+    "actor": "25",
+    "target": "ina",
+    "frame_idx": 674,
+    "raw_line": "25 ina"
+  },
+  {
+    "type": "kill",
+    "time": 337.5,
+    "actor": "25",
+    "target": "ine",
+    "frame_idx": 675,
+    "raw_line": "25 ine"
+  },
+  {
+    "type": "kill",
+    "time": 338.0,
+    "actor": "-",
+    "target": "mes",
+    "frame_idx": 676,
+    "raw_line": "- J 25 mes"
+  },
+  {
+    "type": "kill",
+    "time": 338.5,
+    "actor": "25",
+    "target": "ia",
+    "frame_idx": 677,
+    "raw_line": "25 ia"
+  },
+  {
+    "type": "kill",
+    "time": 340.0,
+    "actor": "NG",
+    "target": "m2",
+    "frame_idx": 680,
+    "raw_line": "NG 25 m2"
+  },
+  {
+    "type": "kill",
+    "time": 341.5,
+    "actor": "is",
+    "target": "ad",
+    "frame_idx": 683,
+    "raw_line": "is ad"
+  },
+  {
+    "type": "kill",
+    "time": 341.5,
+    "actor": "~",
+    "target": "252",
+    "frame_idx": 683,
+    "raw_line": "~ ~ 252"
+  },
+  {
+    "type": "kill",
+    "time": 342.0,
+    "actor": ")",
+    "target": "A",
+    "frame_idx": 684,
+    "raw_line": ") A"
+  },
+  {
+    "type": "kill",
+    "time": 342.0,
+    "actor": "~",
+    "target": "ins",
+    "frame_idx": 684,
+    "raw_line": "~ 25 ins"
+  },
+  {
+    "type": "kill",
+    "time": 342.5,
+    "actor": "\u201cTS",
+    "target": "was",
+    "frame_idx": 685,
+    "raw_line": "\u201cTS 9B was"
+  },
+  {
+    "type": "kill",
+    "time": 343.0,
+    "actor": "xX",
+    "target": "Poy",
+    "frame_idx": 686,
+    "raw_line": "xX 25 Poy"
+  },
+  {
+    "type": "kill",
+    "time": 343.5,
+    "actor": "\u201c7",
+    "target": "ua",
+    "frame_idx": 687,
+    "raw_line": "\u201c7 25 ua"
+  },
+  {
+    "type": "kill",
+    "time": 344.0,
+    "actor": "at,",
+    "target": "Sid",
+    "frame_idx": 688,
+    "raw_line": "at, Sid"
+  },
+  {
+    "type": "kill",
+    "time": 344.5,
+    "actor": ".",
+    "target": "QZ",
+    "frame_idx": 689,
+    "raw_line": ". QZ"
+  },
+  {
+    "type": "kill",
+    "time": 345.5,
+    "actor": "ha",
+    "target": "fed",
+    "frame_idx": 691,
+    "raw_line": "ha fed"
+  },
+  {
+    "type": "kill",
+    "time": 345.5,
+    "actor": ",",
+    "target": "wz",
+    "frame_idx": 691,
+    "raw_line": ", 17 wz"
+  },
+  {
+    "type": "kill",
+    "time": 346.5,
+    "actor": "bn",
+    "target": "iad",
+    "frame_idx": 693,
+    "raw_line": "bn iad"
+  },
+  {
+    "type": "kill",
+    "time": 346.5,
+    "actor": ":",
+    "target": "V2",
+    "frame_idx": 693,
+    "raw_line": ": V2"
+  },
+  {
+    "type": "kill",
+    "time": 347.5,
+    "actor": ">",
+    "target": ">",
+    "frame_idx": 695,
+    "raw_line": "> \u2014 >"
+  },
+  {
+    "type": "kill",
+    "time": 349.0,
+    "actor": "-",
+    "target": "F",
+    "frame_idx": 698,
+    "raw_line": "- F"
+  },
+  {
+    "type": "kill",
+    "time": 350.5,
+    "actor": "ee",
+    "target": "ee",
+    "frame_idx": 701,
+    "raw_line": "ee i i.) a. ~ ee"
+  },
+  {
+    "type": "kill",
+    "time": 351.5,
+    "actor": "\u201cBye",
+    "target": "f",
+    "frame_idx": 703,
+    "raw_line": "\u201cBye f"
+  },
+  {
+    "type": "kill",
+    "time": 352.0,
+    "actor": "may",
+    "target": "7",
+    "frame_idx": 704,
+    "raw_line": "may 7"
+  },
+  {
+    "type": "kill",
+    "time": 352.0,
+    "actor": "see",
+    "target": "\u00a2",
+    "frame_idx": 704,
+    "raw_line": "see \u00a2"
+  },
+  {
+    "type": "kill",
+    "time": 352.5,
+    "actor": "Bye",
+    "target": ",",
+    "frame_idx": 705,
+    "raw_line": "Bye ,"
+  },
+  {
+    "type": "kill",
+    "time": 353.0,
+    "actor": "\u2014",
+    "target": "{",
+    "frame_idx": 706,
+    "raw_line": "\u2014 &.. \u00a2 {"
+  },
+  {
+    "type": "kill",
+    "time": 354.0,
+    "actor": "Sve",
+    "target": "|",
+    "frame_idx": 708,
+    "raw_line": "Sve |"
+  },
+  {
+    "type": "kill",
+    "time": 354.5,
+    "actor": "Bue",
+    "target": "\u00a2",
+    "frame_idx": 709,
+    "raw_line": "Bue \u00a2"
+  },
+  {
+    "type": "kill",
+    "time": 356.5,
+    "actor": "Swo",
+    "target": "L",
+    "frame_idx": 713,
+    "raw_line": "Swo - L"
+  },
+  {
+    "type": "kill",
+    "time": 358.0,
+    "actor": "Xue",
+    "target": "7",
+    "frame_idx": 716,
+    "raw_line": "Xue 7"
+  },
+  {
+    "type": "kill",
+    "time": 359.0,
+    "actor": "\u2018yy",
+    "target": "5",
+    "frame_idx": 718,
+    "raw_line": "\u2018yy 5"
+  },
+  {
+    "type": "kill",
+    "time": 359.5,
+    "actor": "\u201c",
+    "target": "y",
+    "frame_idx": 719,
+    "raw_line": "\u201c Bwo y"
+  },
+  {
+    "type": "kill",
+    "time": 360.0,
+    "actor": "sus",
+    "target": "\u2014\u00a2",
+    "frame_idx": 720,
+    "raw_line": "sus \u2014\u00a2"
+  },
+  {
+    "type": "kill",
+    "time": 360.5,
+    "actor": ".",
+    "target": "Bwo",
+    "frame_idx": 721,
+    "raw_line": ". Bwo"
+  },
+  {
+    "type": "kill",
+    "time": 362.5,
+    "actor": "i",
+    "target": "en",
+    "frame_idx": 725,
+    "raw_line": "i \\Saee en"
+  },
+  {
+    "type": "kill",
+    "time": 363.0,
+    "actor": "22",
+    "target": "Ee",
+    "frame_idx": 726,
+    "raw_line": "22 Ee"
+  },
+  {
+    "type": "kill",
+    "time": 365.0,
+    "actor": "\u2014",
+    "target": "=\u2014e",
+    "frame_idx": 730,
+    "raw_line": "\u2014 = =\u2014e"
+  },
+  {
+    "type": "kill",
+    "time": 368.0,
+    "actor": "eis",
+    "target": "125",
+    "frame_idx": 736,
+    "raw_line": "eis 25 125"
+  },
+  {
+    "type": "kill",
+    "time": 368.5,
+    "actor": "as",
+    "target": "N",
+    "frame_idx": 737,
+    "raw_line": "as N"
+  },
+  {
+    "type": "kill",
+    "time": 368.5,
+    "actor": "\u201c7.",
+    "target": "mas",
+    "frame_idx": 737,
+    "raw_line": "\u201c7. QB mas"
+  },
+  {
+    "type": "kill",
+    "time": 369.0,
+    "actor": "\u201c\\",
+    "target": "5",
+    "frame_idx": 738,
+    "raw_line": "\u201c\\ 25 5"
+  },
+  {
+    "type": "kill",
+    "time": 369.5,
+    "actor": "25",
+    "target": "ive",
+    "frame_idx": 739,
+    "raw_line": "25 ive"
+  },
+  {
+    "type": "kill",
+    "time": 370.5,
+    "actor": "aN",
+    "target": "wi",
+    "frame_idx": 741,
+    "raw_line": "aN 21 wi"
+  },
+  {
+    "type": "kill",
+    "time": 371.0,
+    "actor": "_",
+    "target": "Z\u00a3",
+    "frame_idx": 742,
+    "raw_line": "_ Z\u00a3"
+  },
+  {
+    "type": "kill",
+    "time": 373.0,
+    "actor": "..../\u2014",
+    "target": "t",
+    "frame_idx": 746,
+    "raw_line": "..../\u2014 t"
+  },
+  {
+    "type": "kill",
+    "time": 373.5,
+    "actor": "|",
+    "target": "oe\u201d",
+    "frame_idx": 747,
+    "raw_line": "| oe\u201d"
+  },
+  {
+    "type": "kill",
+    "time": 373.5,
+    "actor": ".",
+    "target": "was",
+    "frame_idx": 747,
+    "raw_line": ". 19 was"
+  },
+  {
+    "type": "kill",
+    "time": 374.0,
+    "actor": ".",
+    "target": "wes",
+    "frame_idx": 748,
+    "raw_line": ". SS 19 wes"
+  },
+  {
+    "type": "kill",
+    "time": 374.5,
+    "actor": "\u00b0",
+    "target": "19a",
+    "frame_idx": 749,
+    "raw_line": "\u00b0 19a"
+  },
+  {
+    "type": "kill",
+    "time": 375.5,
+    "actor": "WD",
+    "target": "ies",
+    "frame_idx": 751,
+    "raw_line": "WD ies"
+  },
+  {
+    "type": "kill",
+    "time": 376.0,
+    "actor": "WP",
+    "target": "ines",
+    "frame_idx": 752,
+    "raw_line": "WP ines"
+  },
+  {
+    "type": "kill",
+    "time": 376.5,
+    "actor": "VP",
+    "target": "ire",
+    "frame_idx": 753,
+    "raw_line": "VP ire"
+  },
+  {
+    "type": "kill",
+    "time": 377.0,
+    "actor": "TP",
+    "target": "iver",
+    "frame_idx": 754,
+    "raw_line": "TP iver"
+  },
+  {
+    "type": "kill",
+    "time": 378.5,
+    "actor": "\u2014\u2014",
+    "target": "RE",
+    "frame_idx": 757,
+    "raw_line": "\u2014\u2014 RE"
+  },
+  {
+    "type": "kill",
+    "time": 379.0,
+    "actor": "\"a",
+    "target": "_",
+    "frame_idx": 758,
+    "raw_line": "\"a = _"
+  },
+  {
+    "type": "kill",
+    "time": 382.5,
+    "actor": "ote",
+    "target": ";r\u2014t\u00e9\u00ab<aXC'",
+    "frame_idx": 765,
+    "raw_line": "ote ;r\u2014t\u00e9\u00ab<aXC'"
+  },
+  {
+    "type": "kill",
+    "time": 383.0,
+    "actor": "\u2014",
+    "target": "-",
+    "frame_idx": 766,
+    "raw_line": "\u2014 _-_ \u2014 -"
+  },
+  {
+    "type": "kill",
+    "time": 387.5,
+    "actor": "=",
+    "target": "my",
+    "frame_idx": 775,
+    "raw_line": "= my"
+  },
+  {
+    "type": "kill",
+    "time": 388.5,
+    "actor": "=",
+    "target": "wm}",
+    "frame_idx": 777,
+    "raw_line": "= wm}"
+  },
+  {
+    "type": "kill",
+    "time": 389.0,
+    "actor": "=",
+    "target": "$m}",
+    "frame_idx": 778,
+    "raw_line": "= $m}"
+  }
+]

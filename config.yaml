@@ -1,0 +1,17 @@
+fps: 2
+standardize_width: 1280
+standardize_height: 720
+standardize_fps: 30
+
+killfeed_crop: [820, 620, 1279, 700]
+minimap_crop: [20, 500, 220, 720]
+
+player_name: "MY_PLAYER"
+
+frames_dir: "data/frames"
+raw_dir: "data/raw"
+events_dir: "events"
+reports_dir: "reports"
+
+# optional explicit ffmpeg path (use / escape backslashes)
+ffmpeg_path: "C:\\ffmpeg\\bin\\ffmpeg.EXE"

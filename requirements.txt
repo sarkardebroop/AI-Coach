@@ -1,0 +1,12 @@
+opencv-python
+pytesseract
+streamlit
+ffmpeg-python
+pandas
+matplotlib
+Pillow
+jinja2
+scipy
+watchdog
+flask
+python-multipart
